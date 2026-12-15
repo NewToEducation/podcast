@@ -7,7 +7,7 @@
     <title>Class Dismissed with Cameron Smith</title>
     <link>https://newtoeducation.com</link>
     <atom:link href="https://newtoeducation.github.io/podcast/founder-feed.xml" rel="self" type="application/rss+xml"/>
-    <description>A Marine-turned-teacher who taught in Hawaii, Tokyo and Guantanamo Bay — and now runs a tutoring company with over 1,700 members — tells parents what actually works: how kids learn, how to spot real progress, and when tutoring helps (and when it won't). Recorded in Cameron's own voice, produced with AI voice technology; every word written and approved by him.</description>
+    <description>A Marine-turned-teacher who taught in Hawaii, Tokyo and Guantanamo Bay — and now runs a tutoring company — tells parents what actually works: how kids learn, how to spot real progress, and when tutoring helps (and when it won't). Recorded in Cameron's own voice, produced with AI voice technology.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 New To Education, LLC</copyright>
     <itunes:author>Cameron Smith</itunes:author>
@@ -26,7 +26,7 @@
     </image>
     <item>
       <title>From a Marine FAST Team to a Classroom in Guantanamo</title>
-      <description>Cameron Smith — Marine infantry and FAST team veteran turned teacher in Hawaii, Tokyo and Guantanamo Bay, now founder of New To Education (over 1,700 registered members, 300+ tutors) — tells the story of the road from a rifle to a classroom, and the one lesson it taught him about how kids actually learn: confidence is evidence, stacked one small win at a time. Recorded in Cameron's own voice, produced with AI voice technology so he can publish every week from Japan — every word written and approved by him. More at https://newtoeducation.com</description>
+      <description>Cameron Smith — Marine infantry and FAST team veteran turned teacher in Hawaii, Tokyo and Guantanamo Bay, now founder of New To Education — tells the story of the road from a rifle to a classroom, and the one lesson it taught him about how kids actually learn: confidence is evidence, stacked one small win at a time. Recorded in Cameron's own voice, produced with AI voice technology so he can publish every week from Japan. More at https://newtoeducation.com</description>
       <itunes:summary>Cameron Smith tells the story of the road from a Marine FAST team to classrooms in Hawaii, Tokyo and Guantanamo Bay, and the one lesson it taught him about how kids actually learn: confidence is evidence, stacked one small win at a time.</itunes:summary>
       <itunes:author>Cameron Smith</itunes:author>
       <itunes:episodeType>full</itunes:episodeType>
@@ -38,7 +38,7 @@
     </item>
     <item>
       <title>Is My Child Actually Learning in Tutoring? 3 Checks</title>
-      <description>Grades move last — Cameron Smith, Marine-turned-teacher and founder of New To Education (over 1,700 registered members, more than 300 tutors), shares the three checks that show whether tutoring is really working weeks before a report card does: your child can explain it back, the same mistake stops repeating, and they need less help to start. Recorded in my own voice, produced with AI voice technology so I can publish every week from Japan — every word is written and approved by me. More at https://newtoeducation.com</description>
+      <description>Grades move last — Cameron Smith, Marine-turned-teacher and founder of New To Education, shares the three checks that show whether tutoring is really working weeks before a report card does: your child can explain it back, the same mistake stops repeating, and they need less help to start. Recorded in my own voice, produced with AI voice technology so I can publish every week from Japan. More at https://newtoeducation.com</description>
       <itunes:summary>Grades move last. Cameron Smith shares the three checks that show whether tutoring is really working weeks earlier: explain it back, the same mistake stops repeating, and less help needed to start.</itunes:summary>
       <itunes:author>Cameron Smith</itunes:author>
       <itunes:episodeType>full</itunes:episodeType>
@@ -47,6 +47,18 @@
       <pubDate>Tue, 08 Dec 2026 02:14:00 GMT</pubDate>
       <guid isPermaLink="false">founder-podcast-ep2-is-my-child-actually-learning-in-tutoring-3-checks</guid>
       <enclosure url="https://newtoeducation.github.io/podcast/founder-episode-2-is-my-child-actually-learning-in-tutoring-3-checks.mp3" length="10500014" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>What Teachers Wish Parents Knew About Homework</title>
+      <description>Finished is not the same as understood. Cameron Smith shares three homework checks for parents: who did the thinking, whether your child can explain one answer without reading it, and whether the difficulty is productive or blocking everything. Produced with AI voice technology using Cameron Smith's voice, so the show can publish weekly from Japan. More at https://newtoeducation.com</description>
+      <itunes:summary>Three homework checks for parents: who did the thinking, explain one answer without reading it, and tell productive difficulty from difficulty that blocks everything.</itunes:summary>
+      <itunes:author>Cameron Smith</itunes:author>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>5:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <pubDate>Tue, 15 Dec 2026 02:20:56 GMT</pubDate>
+      <guid isPermaLink="false">founder-podcast-ep3-what-teachers-wish-parents-knew-about-homework</guid>
+      <enclosure url="https://newtoeducation.github.io/podcast/founder-episode-3-what-teachers-wish-parents-knew-about-homework.mp3" length="11108562" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
